@@ -1,0 +1,9 @@
+langchain
+faiss-cpu
+gpt4all
+streamlit
+biopython
+pronto
+requests
+instructor-embedding
+transformers
